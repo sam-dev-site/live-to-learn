@@ -10,9 +10,13 @@ Single-page landing site for Live to Learn’s inaugural 2027 Costa Rica program
 2. Swap images in the `images/` folder (keep filenames the same, or update paths in `index.html`).
 3. Commit and push to `main`. GitHub Pages redeploys in about a minute.
 
-## Deploy
+## Deploy (GitHub Pages)
 
-GitHub Pages is enabled on this repo, deploying from the `main` branch root.
+1. Open **https://github.com/sam-dev-site/live-to-learn/settings/pages**
+2. Under **Build and deployment → Source**, choose **GitHub Actions** (not “Deploy from a branch” unless you prefer that).
+3. After the **Deploy to GitHub Pages** workflow runs once (push to `main` triggers it), the site is live at **https://sam-dev-site.github.io/live-to-learn/**
+
+If you see a 404, Pages is not enabled yet or the workflow has not finished (check the **Actions** tab).
 
 ## Future custom domain
 
